@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<bookstore name="XML Bookstore"><authors><author id="1"><name>Тестовый автор</name></author></authors><books><book id="1"><title>Тестовая книга</title><author id="1">Тестовый автор</author><price>100</price><quantity>5</quantity></book></books><customers><customer id="1"><name>Тест Клиент</name><email>test@test.ru</email></customer></customers><orders /></bookstore>

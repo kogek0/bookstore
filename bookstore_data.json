@@ -1,0 +1,183 @@
+{
+  "name": "Книжный рай",
+  "books": [
+    {
+      "book_id": 1,
+      "title": "Преступление и наказание",
+      "author": {
+        "author_id": 1,
+        "name": "Фёдор Достоевский",
+        "birth_year": null
+      },
+      "price": 450,
+      "quantity": 8,
+      "genre": "Классика"
+    },
+    {
+      "book_id": 2,
+      "title": "Война и мир",
+      "author": {
+        "author_id": 2,
+        "name": "Лев Толстой",
+        "birth_year": null
+      },
+      "price": 600,
+      "quantity": 5,
+      "genre": "Классика"
+    },
+    {
+      "book_id": 3,
+      "title": "1984",
+      "author": {
+        "author_id": 3,
+        "name": "Джордж Оруэлл",
+        "birth_year": null
+      },
+      "price": 350,
+      "quantity": 7,
+      "genre": "Антиутопия"
+    },
+    {
+      "book_id": 4,
+      "title": "Мастер и Маргарита",
+      "author": {
+        "author_id": 4,
+        "name": "Михаил Булгаков",
+        "birth_year": null
+      },
+      "price": 500,
+      "quantity": 3,
+      "genre": "Роман"
+    }
+  ],
+  "customers": [
+    {
+      "customer_id": 1,
+      "name": "Иван Иванов",
+      "email": "ivan@mail.ru",
+      "phone": "+79123456789"
+    },
+    {
+      "customer_id": 2,
+      "name": "Мария Петрова",
+      "email": "maria@mail.ru",
+      "phone": ""
+    }
+  ],
+  "orders": [
+    {
+      "order_id": 1,
+      "customer": {
+        "customer_id": 1,
+        "name": "Иван Иванов",
+        "email": "ivan@mail.ru",
+        "phone": "+79123456789"
+      },
+      "items": [
+        {
+          "book": {
+            "book_id": 1,
+            "title": "Преступление и наказание",
+            "author": {
+              "author_id": 1,
+              "name": "Фёдор Достоевский",
+              "birth_year": null
+            },
+            "price": 450,
+            "quantity": 8,
+            "genre": "Классика"
+          },
+          "quantity": 2,
+          "subtotal": 900
+        },
+        {
+          "book": {
+            "book_id": 3,
+            "title": "1984",
+            "author": {
+              "author_id": 3,
+              "name": "Джордж Оруэлл",
+              "birth_year": null
+            },
+            "price": 350,
+            "quantity": 7,
+            "genre": "Антиутопия"
+          },
+          "quantity": 1,
+          "subtotal": 350
+        }
+      ],
+      "order_date": "2025-11-05T10:35:40.567279",
+      "total_amount": 1250,
+      "status": "обработан"
+    },
+    {
+      "order_id": 2,
+      "customer": {
+        "customer_id": 2,
+        "name": "Мария Петрова",
+        "email": "maria@mail.ru",
+        "phone": ""
+      },
+      "items": [
+        {
+          "book": {
+            "book_id": 2,
+            "title": "Война и мир",
+            "author": {
+              "author_id": 2,
+              "name": "Лев Толстой",
+              "birth_year": null
+            },
+            "price": 600,
+            "quantity": 5,
+            "genre": "Классика"
+          },
+          "quantity": 1,
+          "subtotal": 600
+        },
+        {
+          "book": {
+            "book_id": 4,
+            "title": "Мастер и Маргарита",
+            "author": {
+              "author_id": 4,
+              "name": "Михаил Булгаков",
+              "birth_year": null
+            },
+            "price": 500,
+            "quantity": 3,
+            "genre": "Роман"
+          },
+          "quantity": 2,
+          "subtotal": 1000
+        }
+      ],
+      "order_date": "2025-11-05T10:35:40.567325",
+      "total_amount": 1600,
+      "status": "новый"
+    }
+  ],
+  "authors": [
+    {
+      "author_id": 1,
+      "name": "Фёдор Достоевский",
+      "birth_year": null
+    },
+    {
+      "author_id": 2,
+      "name": "Лев Толстой",
+      "birth_year": null
+    },
+    {
+      "author_id": 3,
+      "name": "Джордж Оруэлл",
+      "birth_year": null
+    },
+    {
+      "author_id": 4,
+      "name": "Михаил Булгаков",
+      "birth_year": null
+    }
+  ]
+}
